@@ -25,3 +25,7 @@ posgresql:\d+table
 
 #quit
 posgresql:\q
+
+# dump
+1.  pg_dump -U postgres --format=c --file=ingimar.sqlc clb
+2.  pg_dump -U postgres -s clb > clb.dump
