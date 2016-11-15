@@ -1,7 +1,9 @@
 #See all running containers on your system
 $docker ps <br>
 [reference ](https://docs.docker.com/engine/reference/commandline/ps/) <br>
+
 -a, --all             Show all containers (default shows just running)
+$docker ps -a <br>
 
 #See all images on your system
 $docker images -a
