@@ -12,4 +12,5 @@ It can also be set via command line with the standalone goal:<br>
 `mvn surefire-report:report -DshowSuccess=false`
 
 #maven-shade plugin
-https://maven.apache.org/plugins/maven-shade-plugin/
+[maven-shade-plugin](https://maven.apache.org/plugins/maven-shade-plugin/) <br>
+This plugin provides the capability to package the artifact in an uber-jar, including its dependencies and to shade - i.e. rename - the packages of some of the dependencies.
